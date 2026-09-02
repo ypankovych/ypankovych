@@ -3,6 +3,8 @@
 	<img src="https://komarev.com/ghpvc/?username=ypankovych&label=Visits" alt="ypankovych" />
 </p>
 
+<img src="https://carstream.live/api/badge/cb_QtsBcX9Gu0TeBF8sz4bjUbyI7Nw0DoSG.svg?show=fuel" alt="Audi Q8 status">
+
 ## Social
 Im an active SO community member and [PSF Managing member](https://python.org/psf/membership/#:~:text=Managing%20members%20are%20people%20who,the%20PSF's%20working%20groups%20etc.):
 
