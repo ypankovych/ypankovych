@@ -5,11 +5,13 @@
 
 <img src="https://carstream.live/api/badge/cb_QtsBcX9Gu0TeBF8sz4bjUbyI7Nw0DoSG.svg?show=fuel" alt="Audi Q8 status">
 
-https://carstream.live/
+### What I'm building
 
-https://clipward.dev/
+**[CarStream](https://carstream.live/)**: live telemetry for your car. A small head unit and an OBD adapter stream trips, engine data, GPS and fault codes to a web dashboard and a mobile app. The badge above is my own car, live.
 
-https://macwand.dev/
+**[Clipward](https://clipward.dev/)**: a small, private clipboard manager for macOS. It keeps everything you copy, encrypts the history on disk, and never stores what comes from a password manager.
+
+**[MacWand](https://macwand.dev/)**: a fast, native disk cleaner for macOS. A Rust scanner checks a couple of million files in seconds, a SwiftUI app shows what takes up space, and everything goes to the Trash first.
 
 ## Social
 Im an active SO community member and [PSF Managing member](https://python.org/psf/membership/#:~:text=Managing%20members%20are%20people%20who,the%20PSF's%20working%20groups%20etc.):
